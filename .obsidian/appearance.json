@@ -1,3 +1,4 @@
 {
-  "interfaceFontFamily": "Monaco"
+  "interfaceFontFamily": "Monaco",
+  "showRibbon": true
 }
