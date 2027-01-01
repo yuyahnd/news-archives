@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "daily/2026/12/2026-12-31.md",
+                "file": "daily/2027/01/2027-01-01.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-12-31"
+              "title": "2027-01-01"
             }
           }
         ]
@@ -191,8 +191,11 @@
   },
   "active": "35a31f5187b48531",
   "lastOpenFiles": [
-    "daily/2026/12/2026-12-30.md",
     "daily/2026/12/2026-12-31.md",
+    "daily/2027/01/2027-01-01.md",
+    "daily/2027/01",
+    "daily/2027",
+    "daily/2026/12/2026-12-30.md",
     "daily/2026/12/2026-12-29.md",
     "daily/2026/12/2026-12-28.md",
     "daily/2026/12/2026-12-27.md",
@@ -216,7 +219,6 @@
     "daily/2026/12/2026-12-09.md",
     "daily/2026/12/2026-12-08.md",
     "daily/2026/12/2026-12-07.md",
-    "daily/2026/12/2026-12-06.md",
     "daily/2026/12",
     "daily/2026/11",
     "daily/2026/10",
@@ -224,8 +226,6 @@
     "daily/2026/08",
     "daily/2026/07",
     "daily/2026/06",
-    "daily/2026/05",
-    "daily/2026/04",
-    "daily/2026/03"
+    "daily/2026/05"
   ]
 }
